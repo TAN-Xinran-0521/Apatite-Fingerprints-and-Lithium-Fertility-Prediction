@@ -69,4 +69,4 @@ To predict the lithium fertility of new apatite samples, use `predict_new_sample
     ```bash
     python models/scripts/predict_new_samples.py
     ```
-The output will include the original data plus probability scores and a final **'Fertile (True)'** or **'Barren (False)'** classification.
+The output will include the original data and a final **'Fertile (True)'** or **'Barren (False)'** classification.
