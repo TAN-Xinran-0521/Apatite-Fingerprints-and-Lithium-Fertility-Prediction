@@ -43,7 +43,7 @@ This repository contains the machine learning framework and geochemical data ana
 
 ## Script Overview
 
-### 1. Model Evaluation (`eval_performance.py`)
+### 1. Model Evaluation (`model_comparison.py`)
 Generates Precision-Recall (PR) curves and compares the Average Precision (AP) between training and testing sets to evaluate model robustness.
 
 ### 2. SHAP Interpretability (`eval_shap.py`)
@@ -51,11 +51,14 @@ Computes SHAP values to explain the model's decisions. It generates:
 *   **Summary Plots**: Global feature importance.
 *   **Force Plots**: Detailed breakdown for individual apatite samples.
 
-### 3. Confusion Matrix (`eval_confusion_matrix.py`)
+### 3. Confusion Matrix (`confusion_matrix.py`)
 Visualizes the classification accuracy for the LR, RF, and Ensemble models using the optimized ensemble threshold of 0.40.
 
 ### 4. Correlation Analysis (`eval_correlation.py`)
 Produces a Pearson correlation heatmap to analyze the geochemical relationships between input features.
+
+### 5. 10-Fold-Cross-Validation (`cross_validation.py`)
+Perform stratified 10-fold cross-validation to evaluate the robustness of Random Forest (RF) and Logistic Regression (LR) models.
 
 ## Prediction on New Data
 
