@@ -9,6 +9,7 @@ This repository contains the machine learning framework and geochemical data ana
 *   **Reproducibility**: Each script in `models/scripts/` is independent. Users only need to set the `DATA_PATH` and `OUTPUT_DIR` to run them.
 
 ## Repository Structure
+```
 ├── data/
 │ └── processed/ # Contains Train_Imputed_Median.csv & Test_Imputed_Median.csv
 │ └── raw/ # Contains raw data
@@ -26,7 +27,7 @@ This repository contains the machine learning framework and geochemical data ana
 │   └── predict_new_samples.py # Main prediction tool for new data
 ├── figures/
 └── requirements.txt # Python dependencies
-
+```
 
 ## Installation & Setup  Installation & Setup
 
